@@ -1,0 +1,39 @@
+{
+  "schema_version": "1",
+  "id": "plan-008-personalized-learning",
+  "title": "歧义评估个性化学习",
+  "attractor": "docs/architecture/attractors/intent-compiler-attractor.md",
+  "baseline": "产品需求文档（PRD）.md",
+  "owner": "sdk",
+  "status": "closed",
+  "goals": [
+    "实现 LearningDataRecorder 记录用户编辑和反问响应数据",
+    "实现 PatternAdjuster 根据历史数据调整规则权重",
+    "LearningAssessor 包装 AmbiguityAssessor 并接入学习数据"
+  ],
+  "non_goals": [
+    "模型持久化到文件系统",
+    "跨 session 学习数据迁移"
+  ],
+  "exit_criteria": [
+    "用户反复编辑同一模式时降低该规则的权重",
+    "用户频繁跳过某类反问时自动降低阈值敏感度"
+  ],
+  "validation_checklist": [
+    "学习数据记录测试",
+    "权重调整测试"
+  ],
+  "closure_evidence": [
+    "docs/plans/plan-008-personalized-learning.md",
+    "audit-008-learning"
+  ],
+  "verification_runs": [
+    "ver-7e02b39ad86e"
+  ],
+  "audit_ids": [
+    "audit-008-learning"
+  ],
+  "created_at": "2026-05-27T16:14:24.372736+00:00",
+  "updated_at": "2026-05-27T16:18:27.054177+00:00",
+  "doc_path": "/Users/cc/ai/intent-compiler/docs/plans/plan-008-personalized-learning.md"
+}

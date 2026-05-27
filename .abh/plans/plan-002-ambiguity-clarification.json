@@ -1,0 +1,42 @@
+{
+  "schema_version": "1",
+  "id": "plan-002-ambiguity-clarification",
+  "title": "歧义评估与澄清对话",
+  "attractor": "docs/architecture/attractors/intent-compiler-attractor.md",
+  "baseline": "产品需求文档（PRD）.md",
+  "owner": "sdk",
+  "status": "closed",
+  "goals": [
+    "实现预定义规则集歧义检测",
+    "实现置信度阈值评估机制",
+    "支持 AI 主动发出多轮反问",
+    "实现差异感知反问策略"
+  ],
+  "non_goals": [
+    "用户偏好设置（总是先问/尽量不问/智能判断）",
+    "用户个性化歧义学习"
+  ],
+  "exit_criteria": [
+    "模糊指代输入触发反问",
+    "信息充分后不再追问"
+  ],
+  "validation_checklist": [
+    "规则集单元测试",
+    "多轮反问集成测试"
+  ],
+  "closure_evidence": [
+    "docs/plans/plan-002-ambiguity-clarification.md",
+    "audit-002-ambiguity"
+  ],
+  "verification_runs": [
+    "ver-f691c1813e37",
+    "ver-86406bcb6936",
+    "ver-e59683f52336"
+  ],
+  "audit_ids": [
+    "audit-002-ambiguity"
+  ],
+  "created_at": "2026-05-27T15:58:43.667986+00:00",
+  "updated_at": "2026-05-27T16:06:09.909088+00:00",
+  "doc_path": "/Users/cc/ai/intent-compiler/docs/plans/plan-002-ambiguity-clarification.md"
+}

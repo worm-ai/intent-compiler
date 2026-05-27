@@ -1,0 +1,24 @@
+{
+  "name": "intent-compiler",
+  "version": "0.1.0",
+  "description": "AI 意图结构化翻译与确认工具 - 将模糊自然语言编译为确定的结构化意图",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["codex", "skills", "intent-compiler", "ai"],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0",
+    "@types/node": "^22.0.0"
+  },
+  "dependencies": {}
+}

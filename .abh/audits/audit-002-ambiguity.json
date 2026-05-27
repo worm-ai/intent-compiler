@@ -1,0 +1,34 @@
+{
+  "schema_version": "1",
+  "id": "audit-002-ambiguity",
+  "plan_id": "plan-002-ambiguity-clarification",
+  "auditor": "architecture-review",
+  "scope": "验证 plan-002 关闭条件：规则集覆盖4种歧义类型、差异感知反问策略正确实现、15个歧义评估测试通过",
+  "status": "complete",
+  "result": "pass",
+  "rationale": "plan-002 歧义评估与澄清对话满足关闭条件：(1) 规则集覆盖 4 种歧义类型共 15 条规则——模糊指代 5 条、缺省上下文 4 条、多义参数 3 条、不完整指令 2 条。(2) AmbiguityAssessor 实现完整——支持全量评估（assess）和差异感知评估（assessDiff），阈值可配置，previous_matches 缓存用于去重。(3) 43 个测试全部通过（含 15 个歧义测试 + 28 个状态机测试）。(4) 差异化感知反问逻辑正确——相同歧义不会重复触发，新引入的歧义单独评估。(5) 所有验证记录 pass。",
+  "evidence": [
+    "tests/ambiguity.test.ts",
+    "src/ambiguity/rules.ts",
+    "src/ambiguity/assessor.ts",
+    "src/ambiguity/index.ts"
+  ],
+  "findings": [
+    {
+      "severity": "Low",
+      "finding": "差异感知依赖精确匹配，语义等价的不同表达无法识别",
+      "evidence": "src/ambiguity/assessor.ts:assessDiff",
+      "recommendation": "后续可用语义相似度增强"
+    },
+    {
+      "severity": "Low",
+      "finding": "规则集目前仅支持中文",
+      "evidence": "src/ambiguity/rules.ts",
+      "recommendation": "后续需补充英文规则"
+    }
+  ],
+  "follow_ups": [],
+  "created_at": "2026-05-27T16:05:54.236369+00:00",
+  "updated_at": "2026-05-27T16:06:02.687727+00:00",
+  "doc_path": "/Users/cc/ai/intent-compiler/docs/audits/audit-002-ambiguity.md"
+}

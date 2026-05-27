@@ -1,0 +1,26 @@
+{
+  "schema_version": "1",
+  "id": "audit-004-tracing",
+  "plan_id": "plan-004-rollback-tracing",
+  "auditor": "architecture-review",
+  "scope": "验证 plan-004 关闭条件：EvolutionTracer 版本链+差异diff+操作日志+副作用检测完整实现、9个追溯测试通过",
+  "status": "complete",
+  "result": "pass",
+  "rationale": "plan-004 差异回退与演化链追溯满足关闭条件：(1) EvolutionTracer 完整实现版本链管理——createRecord / addVersion / logOperation / getRecord 全部就绪，支持 4 种触发源枚举。(2) computeDiff 支持 intent_summary、sub_tasks 增删改的 JSON Patch 差异输出。(3) detectSideEffects 可检测引用关系导致的副作用并生成警告。(4) ConfirmationCardRenderer（继承自 plan-003）renderRollback 和 renderMini 满足差异回退和迷你确认卡需求。(5) 65 个测试全部通过（28 状态机 + 15 歧义 + 13 校验渲染 + 9 追溯）。(6) 全部 4 个 MVP 计划已实现。",
+  "evidence": [
+    "tests/tracing.test.ts",
+    "src/tracing/index.ts"
+  ],
+  "findings": [
+    {
+      "severity": "Low",
+      "finding": "副作用检测目前基于模板引用 {ref}，未覆盖语义级依赖分析",
+      "evidence": "src/tracing/index.ts",
+      "recommendation": "后续可增强"
+    }
+  ],
+  "follow_ups": [],
+  "created_at": "2026-05-27T16:09:01.680839+00:00",
+  "updated_at": "2026-05-27T16:09:12.875314+00:00",
+  "doc_path": "/Users/cc/ai/intent-compiler/docs/audits/audit-004-tracing.md"
+}

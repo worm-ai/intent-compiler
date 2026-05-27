@@ -1,0 +1,24 @@
+{
+  "schema_version": "1",
+  "id": "ver-f691c1813e37",
+  "plan_id": "plan-002-ambiguity-clarification",
+  "command": "PRD 3.2.1-3.2.2 需求清单检查",
+  "result": "pass",
+  "artifacts": [
+    "产品需求文档（PRD）.md"
+  ],
+  "failed_checks": [],
+  "failure_classifications": [],
+  "environment": {
+    "plan": {
+      "updated_at": "2026-05-27T15:59:44.644556+00:00",
+      "content_hash": "9cf19c07b521c6e0f9f1c373ef71c151dfb9506c58803bb8f0de277067c94a1d",
+      "validation_checklist": [
+        "规则集单元测试",
+        "多轮反问集成测试"
+      ]
+    }
+  },
+  "trust_level": "manual_record",
+  "created_at": "2026-05-27T15:59:50.710783+00:00"
+}

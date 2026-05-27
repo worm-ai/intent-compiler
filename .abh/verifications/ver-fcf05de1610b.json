@@ -1,0 +1,24 @@
+{
+  "schema_version": "1",
+  "id": "ver-fcf05de1610b",
+  "plan_id": "plan-003-intent-confirmation",
+  "command": "PRD 3.2.3+3.2.4 需求清单检查",
+  "result": "pass",
+  "artifacts": [
+    "产品需求文档（PRD）.md"
+  ],
+  "failed_checks": [],
+  "failure_classifications": [],
+  "environment": {
+    "plan": {
+      "updated_at": "2026-05-27T15:59:44.674333+00:00",
+      "content_hash": "d189fe790c62c2c9e33043aa2dcc29595e17c91202e942083aa92b186b7ad309",
+      "validation_checklist": [
+        "JSON Schema 校验测试",
+        "确认卡片渲染测试"
+      ]
+    }
+  },
+  "trust_level": "manual_record",
+  "created_at": "2026-05-27T15:59:50.722007+00:00"
+}

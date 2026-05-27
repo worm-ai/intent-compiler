@@ -1,0 +1,24 @@
+{
+  "schema_version": "1",
+  "id": "ver-0dac3d7db863",
+  "plan_id": "plan-004-rollback-tracing",
+  "command": "演化链追溯模块检查：EvolutionTracer + JsonPatchDiff + 副作用检测",
+  "result": "pass",
+  "artifacts": [
+    "src/tracing/index.ts"
+  ],
+  "failed_checks": [],
+  "failure_classifications": [],
+  "environment": {
+    "plan": {
+      "updated_at": "2026-05-27T16:09:01.647729+00:00",
+      "content_hash": "42ffe81aecef3842ca64a4565763d725a88dc4098c6eb2d675fcc0b957ec8219",
+      "validation_checklist": [
+        "差异回退集成测试",
+        "演化链追溯记录检查"
+      ]
+    }
+  },
+  "trust_level": "manual_record",
+  "created_at": "2026-05-27T16:09:01.658977+00:00"
+}

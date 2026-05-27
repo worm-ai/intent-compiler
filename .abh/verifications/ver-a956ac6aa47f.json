@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "id": "ver-a956ac6aa47f",
+  "plan_id": "plan-005-user-preferences",
+  "command": "npx vitest run",
+  "result": "pass",
+  "artifacts": [
+    "tests/preferences.test.ts",
+    "src/preferences/index.ts"
+  ],
+  "failed_checks": [],
+  "failure_classifications": [],
+  "environment": {
+    "plan": {
+      "updated_at": "2026-05-27T16:10:36.016129+00:00",
+      "content_hash": "4f9e2845d11d5d6daab292f2237e16879d09124aa110551ac58b39948c29124f",
+      "validation_checklist": [
+        "UserPreferences 单元测试",
+        "偏好配置集成测试"
+      ]
+    }
+  },
+  "trust_level": "manual_record",
+  "created_at": "2026-05-27T16:11:26.739213+00:00"
+}

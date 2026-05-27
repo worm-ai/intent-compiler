@@ -1,0 +1,30 @@
+{
+  "schema_version": "1",
+  "id": "ver-4843c041ea72",
+  "plan_id": "plan-001-foundation",
+  "command": "项目结构检查：存在 package.json tsconfig.json src/ 目录 tests/ 目录",
+  "result": "pass",
+  "artifacts": [
+    "package.json",
+    "tsconfig.json",
+    "src/index.ts",
+    "src/state-machine/states.ts",
+    "src/state-machine/index.ts",
+    "src/hooks/index.ts",
+    "src/types/intent.ts"
+  ],
+  "failed_checks": [],
+  "failure_classifications": [],
+  "environment": {
+    "plan": {
+      "updated_at": "2026-05-27T16:02:39.621874+00:00",
+      "content_hash": "f999c7a1ba470a35c4ad6192deb97a58d8dc98a874f41bd52aa8a64b68073bba",
+      "validation_checklist": [
+        "项目结构检查",
+        "状态机单元测试通过"
+      ]
+    }
+  },
+  "trust_level": "manual_record",
+  "created_at": "2026-05-27T16:02:39.635290+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": "1",
+  "id": "attractor-abh-core",
+  "title": "ABH Core",
+  "version": "0.1.0",
+  "status": "superseded",
+  "path": "docs/architecture/attractors/abh-core-attractor.md",
+  "owner": "architecture",
+  "supersedes": "none",
+  "reason": "被 attractor-intent-compiler 取代，Intent Compiler 项目以 PRD 核心定位为专属吸引子。",
+  "impact": "所有新 plan 应绑定 attractor-intent-compiler，本吸引子仅作为 ABH 通用不变量参考。",
+  "migration_strategy": "",
+  "intent": "Keep this repository converging around a Git-native, evidence-first, audit-gated workflow.",
+  "invariants": [
+    "Work starts from an active attractor.",
+    "Implementation slices close through plan, verification, audit, and memory when needed.",
+    "Machine-readable state and Markdown records must stay consistent."
+  ],
+  "created_at": "2026-05-27T15:56:01.233757+00:00",
+  "updated_at": "2026-05-27T15:56:28.238970+00:00",
+  "doc_path": "docs/architecture/attractors/abh-core-attractor.md"
+}

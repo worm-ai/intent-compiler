@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "id": "ver-548478d2f94b",
+  "plan_id": "plan-006-side-effect-detection",
+  "command": "npx vitest run",
+  "result": "pass",
+  "artifacts": [
+    "tests/tracing.test.ts",
+    "src/tracing/index.ts"
+  ],
+  "failed_checks": [],
+  "failure_classifications": [],
+  "environment": {
+    "plan": {
+      "updated_at": "2026-05-27T16:11:54.233779+00:00",
+      "content_hash": "f5e303bb2179c7b7ecf60458d12df7f61fb3b4d25c31d145fc07f26b2a21c7d1",
+      "validation_checklist": [
+        "副作用检测单元测试",
+        "状态机集成测试"
+      ]
+    }
+  },
+  "trust_level": "manual_record",
+  "created_at": "2026-05-27T16:13:12.562160+00:00"
+}

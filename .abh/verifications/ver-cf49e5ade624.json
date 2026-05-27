@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "id": "ver-cf49e5ade624",
+  "plan_id": "plan-007-intent-templates",
+  "command": "npx vitest run",
+  "result": "pass",
+  "artifacts": [
+    "tests/intent-templates.test.ts",
+    "src/intent-templates/index.ts"
+  ],
+  "failed_checks": [],
+  "failure_classifications": [],
+  "environment": {
+    "plan": {
+      "updated_at": "2026-05-27T16:14:39.781394+00:00",
+      "content_hash": "2d4978627daf4a9f320a30f37b0984c714d37b183df3e197ce3b2f3bcd75b983",
+      "validation_checklist": [
+        "模板库单元测试",
+        "模板匹配集成测试"
+      ]
+    }
+  },
+  "trust_level": "manual_record",
+  "created_at": "2026-05-27T16:16:36.702503+00:00"
+}

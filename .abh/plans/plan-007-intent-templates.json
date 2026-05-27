@@ -1,0 +1,41 @@
+{
+  "schema_version": "1",
+  "id": "plan-007-intent-templates",
+  "title": "意图模板库",
+  "attractor": "docs/architecture/attractors/intent-compiler-attractor.md",
+  "baseline": "产品需求文档（PRD）.md",
+  "owner": "sdk",
+  "status": "closed",
+  "goals": [
+    "定义 IntentTemplate 类型（领域+工具集+子任务模板）",
+    "预置编码领域模板（修改代码/重构/调试）",
+    "预置项目管理模板（修改计划/分配任务/通知成员）",
+    "预置文档处理模板（创建/修改/格式化文档）",
+    "实现 IntentTemplateMatcher 根据用户输入自动匹配推荐模板"
+  ],
+  "non_goals": [
+    "模板编辑工具（UI）",
+    "跨平台模板适配"
+  ],
+  "exit_criteria": [
+    "支持按领域(dimension)查询和检索模板",
+    "至少 3 个领域共 8 个模板"
+  ],
+  "validation_checklist": [
+    "模板库单元测试",
+    "模板匹配集成测试"
+  ],
+  "closure_evidence": [
+    "docs/plans/plan-007-intent-templates.md",
+    "audit-007-templates"
+  ],
+  "verification_runs": [
+    "ver-cf49e5ade624"
+  ],
+  "audit_ids": [
+    "audit-007-templates"
+  ],
+  "created_at": "2026-05-27T16:14:24.358793+00:00",
+  "updated_at": "2026-05-27T16:16:54.028271+00:00",
+  "doc_path": "/Users/cc/ai/intent-compiler/docs/plans/plan-007-intent-templates.md"
+}

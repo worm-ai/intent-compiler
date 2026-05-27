@@ -1,0 +1,25 @@
+{
+  "name": "intent-compiler",
+  "version": "0.1.0",
+  "title": "意图编译器 (Intent Compiler)",
+  "description": "将模糊自然语言编译为确定的结构化意图，通过人类确认消除 AI 沟通歧义。",
+  "author": "Intent Compiler Team",
+  "license": "MIT",
+  "entry": "dist/skill-entry.js",
+  "hooks": {
+    "on_user_input": true,
+    "on_ai_response": true
+  },
+  "capabilities": [
+    "ambiguity-assessment",
+    "intent-compilation",
+    "confirmation-card",
+    "rollback-tracing",
+    "template-matching"
+  ],
+  "config": {
+    "ambiguity_threshold": 0.4,
+    "clarification_strategy": "smart",
+    "confirmation_mode": "full_card"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "id": "ver-e59683f52336",
+  "plan_id": "plan-002-ambiguity-clarification",
+  "command": "歧义评估模块检查：ALL_AMBIGUITY_RULES 包含 4 种歧义类型 15 条规则",
+  "result": "pass",
+  "artifacts": [
+    "src/ambiguity/rules.ts",
+    "src/ambiguity/assessor.ts"
+  ],
+  "failed_checks": [],
+  "failure_classifications": [],
+  "environment": {
+    "plan": {
+      "updated_at": "2026-05-27T16:05:54.200932+00:00",
+      "content_hash": "9cf19c07b521c6e0f9f1c373ef71c151dfb9506c58803bb8f0de277067c94a1d",
+      "validation_checklist": [
+        "规则集单元测试",
+        "多轮反问集成测试"
+      ]
+    }
+  },
+  "trust_level": "manual_record",
+  "created_at": "2026-05-27T16:05:54.214730+00:00"
+}

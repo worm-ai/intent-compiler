@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "id": "attractor-intent-compiler",
+  "title": "Intent Compiler Core",
+  "version": "0.1.0",
+  "status": "active",
+  "path": "docs/architecture/attractors/intent-compiler-attractor.md",
+  "owner": "architecture",
+  "supersedes": "attractor-abh-core",
+  "reason": "Intent Compiler 项目专属吸引子，以 PRD 核心定位为基线，替代通用 ABH Core 吸引子。",
+  "impact": "所有计划必须绑定本吸引子，不再使用 attractor-abh-core。",
+  "migration_strategy": "运行 abh doctor 确认一致性后，后续 plan 创建时使用本吸引子 id。",
+  "intent": "在 AI 动手执行之前，强制完成意图对齐——将模糊自然语言编译为确定的结构化意图，通过人类确认构成安全闸门，从根本上消除用户说甲、AI 理解成乙的沟通歧义。完整闭环：自然语言 → 结构化意图翻译 → 人类确认（可多轮）→ AI 执行 → 不满意回退。",
+  "invariants": [
+    "全覆盖拦截：所有用户输入无论复杂度均须经过编译确认流程，零信任安全模型，无用户输入可绕过。",
+    "三层保证：系统指令约束 → 输出格式校验 → 人类确认裁决，逐层拦截偏差。",
+    "结构化意图无歧义：所有自然语言指代已解析为具体实例、ID 或确定值，采用 意图 → 子任务 → 动作+参数 树形结构，可直接映射为 Function Calling 参数。",
+    "差异感知反问：仅当新输入引入新的模糊实体或指令时才触发反问；简单措辞修改不触发反问，避免过度追问。",
+    "差异回退精确修正：仅重新执行被标记不满意的子任务，已被确认的其他部分保持锁定。",
+    "完整演化链追溯：以 JSON Patch 格式记录每次意图变化的结构化差异，支持事故排查与产品优化。"
+  ],
+  "created_at": "2026-05-27T15:56:28.238801+00:00",
+  "updated_at": "2026-05-27T15:56:28.238970+00:00",
+  "doc_path": "docs/architecture/attractors/intent-compiler-attractor.md"
+}
