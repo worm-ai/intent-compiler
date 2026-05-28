@@ -1,0 +1,27 @@
+{
+  "schema_version": "1",
+  "id": "audit-009-end-to-end-skill-loop",
+  "plan_id": "plan-009-end-to-end-skill-loop",
+  "auditor": "architecture-review",
+  "scope": "验证 plan-009 最小闭环：createSkill 入口 hook 不再非法转移，低歧义可编译，高歧义可澄清，compiled_intent 可确认，确认执行生成执行注入，取消/编辑重译/差异回退/迷你确认可通过 actions 完成并写入追溯记录。",
+  "status": "complete",
+  "result": "pass",
+  "rationale": "plan-009 达成最小端到端 Skill 闭环：新增 tests/skill-entry.test.ts 覆盖 onUserInput 低歧义编译注入、高歧义澄清注入、onAIResponse 拦截 compiled_intent 并渲染确认卡、confirmExecute 生成直接执行指令、cancel 终止、editRetranslate/submitEdit 回到评估、markNotDone/submitRollbackEdit/confirmMini 完成局部回退和仅子任务执行。src/skill-entry.ts 复用已有 assessor/validator/renderer/tracer/state-machine，修复入口非法状态转移，并将演化版本、操作日志、JSON Patch diff 接入真实入口路径。验证记录显示 npm test、npm run build、入口 smoke 均 pass。",
+  "evidence": [
+    "tests/skill-entry.test.ts",
+    "src/skill-entry.ts",
+    "docs/plans/plan-009-end-to-end-skill-loop.md"
+  ],
+  "findings": [
+    {
+      "severity": "Low",
+      "finding": "本轮刻意保留 Codex 平台真实 UI 按钮/API 适配为后续工作",
+      "evidence": "src/skill-entry.ts 暴露 SkillInstance actions 和结构化 display payload",
+      "recommendation": "后续单独创建 Codex UI/API 适配计划"
+    }
+  ],
+  "follow_ups": [],
+  "created_at": "2026-05-28T10:59:41.233285+00:00",
+  "updated_at": "2026-05-28T11:01:10.642703+00:00",
+  "doc_path": "/Users/cc/ai/intent-compiler/docs/audits/audit-009-end-to-end-skill-loop.md"
+}

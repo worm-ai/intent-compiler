@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "id": "ver-8213f417f4ba",
+  "plan_id": "plan-009-end-to-end-skill-loop",
+  "command": "npm run build",
+  "result": "pass",
+  "artifacts": [
+    "src/skill-entry.ts"
+  ],
+  "failed_checks": [],
+  "failure_classifications": [],
+  "environment": {
+    "plan": {
+      "updated_at": "2026-05-28T10:57:05.527825+00:00",
+      "content_hash": "13ec4b6e54e77611859751a01f41d36c820e85f2259fde75e4b01556b36965fa",
+      "validation_checklist": [
+        "npm test",
+        "npm run build",
+        "入口级 smoke：createSkill 主闭环可完成输入→确认卡→确认执行→回退→迷你确认。"
+      ]
+    }
+  },
+  "trust_level": "manual_record",
+  "created_at": "2026-05-28T10:57:05.534350+00:00"
+}

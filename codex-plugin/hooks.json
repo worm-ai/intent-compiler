@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "userPromptSubmit": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node /Users/cc/.codex/hooks/intent-compiler-user-prompt-hook.mjs"
+          }
+        ]
+      }
+    ]
+  }
+}

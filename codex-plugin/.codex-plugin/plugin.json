@@ -1,0 +1,20 @@
+{
+  "name": "intent-compiler",
+  "version": "0.1.0",
+  "description": "Session-scoped strict intent interception for Codex.",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Intent Compiler",
+    "shortDescription": "Session-scoped strict intent interception.",
+    "longDescription": "Intent Compiler asks whether to enable strict intent interception for each Codex session, then routes enabled sessions through clarification, compilation, and confirmation before side effects.",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": "Enable strict intent interception for this session."
+  }
+}

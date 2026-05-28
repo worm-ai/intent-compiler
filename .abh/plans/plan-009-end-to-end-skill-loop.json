@@ -1,0 +1,43 @@
+{
+  "schema_version": "1",
+  "id": "plan-009-end-to-end-skill-loop",
+  "title": "端到端 Skill 闭环接线",
+  "attractor": "docs/architecture/attractors/intent-compiler-attractor.md",
+  "baseline": "产品需求文档（PRD）.md",
+  "owner": "sdk",
+  "status": "closed",
+  "goals": [
+    "修通 createSkill 真实入口闭环，使已实现模块通过 hook 流程协作完成拦截、确认、执行指令、回退和追溯。",
+    "新增入口级测试覆盖 onUserInput/onAIResponse/用户确认/编辑重译/取消/差异回退/迷你确认。"
+  ],
+  "non_goals": [
+    "不实现真实 Codex 平台 UI 按钮 SDK 适配。",
+    "不引入跨 session 持久化存储。"
+  ],
+  "exit_criteria": [
+    "createSkill hooks 在初始状态可正常处理用户输入和 compiled_intent，不再发生非法状态转移。",
+    "确认执行会生成直接执行指令并记录 confirm_execution 操作。",
+    "差异回退会渲染锁定全卡、迷你确认卡，并在确认后仅执行被修改子任务。",
+    "演化链记录包含版本快照、触发源、操作日志和结构化 diff。"
+  ],
+  "validation_checklist": [
+    "npm test",
+    "npm run build",
+    "入口级 smoke：createSkill 主闭环可完成输入→确认卡→确认执行→回退→迷你确认。"
+  ],
+  "closure_evidence": [
+    "docs/plans/plan-009-end-to-end-skill-loop.md",
+    "audit-009-end-to-end-skill-loop"
+  ],
+  "verification_runs": [
+    "ver-6ef7edb6dfd6",
+    "ver-8213f417f4ba",
+    "ver-59e79bdf6cc5"
+  ],
+  "audit_ids": [
+    "audit-009-end-to-end-skill-loop"
+  ],
+  "created_at": "2026-05-28T07:38:32.161899+00:00",
+  "updated_at": "2026-05-28T11:01:24.096745+00:00",
+  "doc_path": "/Users/cc/ai/intent-compiler/docs/plans/plan-009-end-to-end-skill-loop.md"
+}
